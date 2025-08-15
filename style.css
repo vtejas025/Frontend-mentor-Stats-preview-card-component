@@ -1,0 +1,105 @@
+@import url('https://fonts.googleapis.com/css2?family=Big+Shoulders:opsz,wght@10..72,100..900&family=Figtree:ital,wght@0,300..900;1,300..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Kumbh+Sans:wght@100..900&family=Lexend+Deca:wght@100..900&family=Outfit:wght@100..900&family=Young+Serif&display=swap');
+:root{
+    --navy950: hsl(233, 47%, 7%);
+    --blue950: hsl(244, 37%, 16%);
+    --purple500: hsl(277, 64%, 61%);
+    --white1: hsl(0, 0%, 100%);
+    --white2: hsla(0, 0%, 100%, 0.75);
+    --white3: hsla(0, 0%, 100%, 0.6); 
+}
+body{
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--navy950);
+}
+.card{
+    background-color: var(--blue950);
+    width: clamp(20rem,77vw,24.0625rem);
+    height: clamp(53.75rem,90vh,62.5rem);
+    margin-block: 9vh;
+    border-radius: 1rem;
+    overflow: hidden;
+    color: var(--white2);
+    text-align: center;
+    font-family: 'Lexend Deca',sans-serif;
+    font-weight: 400;
+    font-size: 0.9375rem;
+}
+.img{
+    width: 100%;
+    height: 33%;
+    background: url('images/image-header-mobile.jpg') center/cover no-repeat,var(--purple500);
+    background-blend-mode: multiply;
+}
+.inside{
+    width: calc(100% - (clamp(1.25rem,5vw,3rem)*2));
+    height: calc(67% - clamp(2.5rem,4.35vh,3rem));
+    padding-inline: clamp(1.25rem,5vw,3rem);
+    padding-block-start: clamp(2.5rem,4.35vh,3rem);
+}
+h1{
+    margin: 0;
+    color: var(--white1);
+    text-align: center;
+    font-family: 'Inter',sans-serif;
+    font-weight: 700;
+}
+.header{
+    color:var(--purple500);
+}
+.description{
+    line-height: 1.75rem;
+    margin-block-start: clamp(0.9375rem,1.57vh,1.125rem);
+    margin-block-end: clamp(3rem,5vh,3.5rem);
+}
+.space{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 42.5%;
+}
+h2{
+    color: var(--white1);
+    margin: 0;
+    font-weight: 700;
+    font-family: 'Inter',sans-serif;
+}
+.stats{
+    margin: 0.5rem;
+    font-size: 0.875rem;
+    color: var(--white3);
+}
+@media (min-width: 50rem) {
+    .card{
+        width: clamp(50rem,75vw,68rem);
+        height: 30rem;
+        position: relative;
+        margin-block: 25vh;
+        text-align: left;
+    }
+    .img{
+        position: absolute;
+        right: 0px;
+        width: 48%;
+        height: 100%;
+    }
+    .inside{
+        width: calc(52% - clamp(2.375rem,4.66vw,4.2rem)*2);
+        height: calc(100% - 4rem);
+        padding-inline: clamp(2.375rem,4.66vw,4.2rem);
+        padding-block-start: 4rem;
+    }
+    h1{
+        text-align: left;
+        font-size: 2.5rem;
+    }
+    .description{
+        margin-bottom: 3.5rem;
+    }
+    .space{
+        flex-direction: row;
+    }
+}
+
