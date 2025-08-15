@@ -4,9 +4,9 @@ This is a solution to the [Stats preview card component challenge on Frontend Me
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- Solution URL: https://www.frontendmentor.io/solutions/stats-preview-card-component-R2-qzJZxiq
+- Live Site URL: https://vtejas025.github.io/Frontend-mentor-Stats-preview-card-component/
 
 ## Author
 
-- Frontend Mentor - [@yourusername](https://www.frontendmentor.io/profile/yourusername)
+- Frontend Mentor - vtejas025 https://www.frontendmentor.io/profile/vtejas025
